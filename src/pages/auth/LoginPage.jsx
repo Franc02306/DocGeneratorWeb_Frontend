@@ -41,11 +41,16 @@ function LoginPage() {
         sessionStorage.setItem("token", response.data.token);
       }
 
-      if (response.data?.user) {
-        sessionStorage.setItem("user", JSON.stringify(response.data.user));
-      }
+      sessionStorage.setItem(
+        "user",
+        JSON.stringify({
+          id: response.data.id,
+          userName: response.data.userName,
+          email: response.data.email,
+        })
+      );
 
-      navigate("/");
+      navigate("/menu-principal");
     } catch (error) {
       console.error("Error al iniciar sesión:", error);
 
