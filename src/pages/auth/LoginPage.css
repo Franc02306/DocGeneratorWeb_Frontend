@@ -1,0 +1,24 @@
+.login-page {
+  min-height: 100vh;
+}
+
+.login-card {
+  width: 100%;
+}
+
+.login-password-wrapper {
+  width: 100%;
+}
+
+.login-password-wrapper .p-password {
+  width: 100% !important;
+  display: block;
+}
+
+.login-password-wrapper .p-password-input {
+  width: 100% !important;
+}
+
+.login-password-wrapper input {
+  width: 100% !important;
+}
