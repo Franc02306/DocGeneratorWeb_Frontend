@@ -71,10 +71,10 @@ function LoginPage() {
   };
 
   return (
-    <div className="flex align-items-center justify-content-center min-h-screen">
+    <div className="login-page">
       <Toast ref={toast} />
 
-      <div className="surface-card p-5 shadow-2 border-round w-full lg:w-4">
+      <div className="login-card surface-card p-5 shadow-2 border-round">
         <div className="text-center mb-5">
           <img src="/images/doc-gen.png" alt="logo" width="80" />
           <h2 className="mt-3">Generador de Documentos</h2>
